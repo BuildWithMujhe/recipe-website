@@ -1,0 +1,275 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container{
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+    background-color: #e2e5e8;
+    background-image: linear-gradient(98deg, #e2e5e8 0%, #ffffff 100%);
+}
+
+.navContainer{
+    width: 100%;
+    /* background-color: rgba(113, 113, 154, 0.776); */
+    background-color: #000000;
+    background-image: linear-gradient(160deg, #000000 0%, #8085d0 100%);
+    min-height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+nav{
+    width: 100%;
+}
+
+#navList{
+    width: 100%;
+    padding: 15px;
+    /* margin-left: 15px;
+    margin-right: 15px; */
+    list-style: none;
+    font-size: 2.5rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#navLogo{
+    font-size: 2.8rem;
+    color: azure;
+    transition: 0.3s;
+}
+
+#navLogo:hover{
+    color: #ffd700;
+}
+
+a{
+    text-decoration: none;
+    color: azure;
+    transition: all 0.3s ease;
+}
+
+a:hover{
+    color: #ffd700
+}
+
+
+#navItems{
+    display: flex;
+    gap: 40px;   
+}
+
+#navItems a{
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.footerBox{
+    background-color: #000000;
+    background-image: linear-gradient(160deg, #000000 0%, #8085d0 100%);
+    width: 100%;
+    text-align: center;
+    min-height: 40px;
+}
+
+.footerBox p{
+    color: azure;
+    font-size: 1.2rem;
+    padding: 10px;
+}
+
+.contentBox{
+    width: 50%;
+    margin: auto;
+    /* border: 1px solid black; */
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding: 3rem;
+    box-shadow: 0px 0px 40px rgba(0,0,0,0.15);
+
+    border-radius: 20px;
+}
+
+.item{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+
+    padding: 25px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.item:hover{
+    box-shadow: 0px 0px 25px rgba(0,0,0,0.2);
+}
+
+.rightBox{
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s linear 0s;
+    box-shadow: 1px 1px 10px black;
+    cursor: pointer;
+}
+
+.rightBox img{
+    height: 400px;
+    border-radius: 20px;
+    object-fit: cover;
+    display: block;
+    transition: all 0.6s linear 0s;
+}
+
+.rightBox:hover{
+    transform: scale(1.05);
+}
+
+.leftBox{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.leftBox h2{
+    font-size: 2rem;
+    color: #4a4a4a;
+}
+
+.ingBox{
+    font-size: 1.3rem;
+}
+
+.recipeBox{
+    font-size: 1.1rem;
+}
+
+.rightBox .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(36, 34, 34, 0.713);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: all 0.3s linear 0s;
+}
+
+.rightBox:hover .overlay{
+    opacity: 1;
+}
+
+.rightBox .overlay span{
+    color: white;
+    font-size: 1.2rem;
+}
+
+.buyBtn{
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.buyBtn:hover{
+    background-color: white;
+    color: black;
+}
+
+#about{
+    width: 80%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+#about h2{
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+#about p{
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+#contact{
+    width: 80%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+#contact h2{
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+#contact p{
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+@media (max-width: 768px) {
+
+    #navList{
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    #navLogo{
+        font-size: 2rem;
+    }
+
+    #navItems{
+        gap: 20px;
+    }
+
+    .contentBox{
+        width: 90%;
+        padding: 1.5rem;
+    }
+
+    .item{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .rightBox img{
+        width: 100%;
+        height: auto;
+    }
+
+    .footerBox p{
+        font-size: 1rem;
+    }
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+#about h2,
+#contact h2{
+    color: #4b0082;
+    margin-bottom: 15px;
+}
